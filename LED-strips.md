@@ -2,6 +2,7 @@
 # Varieties
 
 * Analog: Bulk control, all LEDs are connected in parallel (like a huge tri-colour LED)
+  * [Adafruit's guide on analog LEDs](https://learn.adafruit.com/rgb-led-strips/schematic)
 * DigitaL: Individually addressable
   * Using one of the following chips
     * [APA102C](https://cdn-shop.adafruit.com/datasheets/APA102.pdf)
