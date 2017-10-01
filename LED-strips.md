@@ -1,6 +1,15 @@
 
+# Varieties
 
-Terminology
+* Analog: Bulk control, all LEDs are connected in parallel (like a huge tri-colour LED)
+* DigitaL: Individually addressable
+  * Using one of the following chips
+    * [APA102C](https://cdn-shop.adafruit.com/datasheets/APA102.pdf)
+    * [WS2801](https://www.embeddedadventures.com/datasheets/SMRT-PIXEL_WS2801.pdf)
+    * [WS2811](https://cdn-shop.adafruit.com/datasheets/WS2811.pdf)
+    * [WS2812](https://cdn-shop.adafruit.com/datasheets/WS2812.pdf)
+
+# Terminology
 
 * IP67 - Waterproof
 * IP65 - Resistant to splashes and jets of water
